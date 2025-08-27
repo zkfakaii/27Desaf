@@ -1,0 +1,47 @@
+h1 {
+    text-align: center;
+    background-color: darkslategray;
+
+}
+
+.borde{
+    text-align: center;
+
+    border-style:solid;
+    background-color: rgb(145, 185, 185);
+    color: rgba(240, 248, 255, 0.651);
+
+}
+#titulo{
+    text-align: center;
+    color: aliceblue;
+    border-style: dashed;
+}
+body{
+    
+    background-color: rgb(171, 165, 207);
+}
+.parrafo1{   
+    text-align: left;
+    font-weight: 1000;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+table {
+width: 50%;
+margin: auto;
+border: solid 1px #ddd;
+
+}
+table, th, td {
+border: 1px solid #ddd;
+}
+.opcion
+{
+    text-align: center;
+
+    border-style:solid;
+    background-color: rgb(77, 97, 97);
+    color: rgba(240, 248, 255, 0.651);
+
+}

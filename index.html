@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>27/08</title>
+    </head>
+    
+    <body>
+        <h1 id="titulo">Bienvenido DOM</h1>
+                <p>Hola, mi nombre es <span class="nombre">____</span>, mucho gusto</p>
+        <select id="selector" onchange="
+        element = document.querySelector('#selector')
+        alert(element.value)
+        body = document.querySelector('body')
+        body.style.backgroundColor = element.value
+        ">
+            <option value="black">Negro</option>
+            <option value="red">Rojo</option>
+            <option value="blue">Azul</option>
+        </select>
+        <p id="p-1"> 0 </p>
+        <button onclick="
+        parrafo = document.querySelector('#p-1')
+        cuenta = Number(parrafo.innerHTML)
+        cuenta = cuenta + 1
+        parrafo.innerHTML = cuenta
+        "> Incrementar </button>
+        <h2 class="borde">T op mejores</h2>
+        <h3></h3>
+        <p class="borde">huevito rey gracias por la burunganga</p>
+        <table>
+            <p class="parrafo1"> AHORA, QUE EMPIECE LA CACERIA</p>
+        </table>
+        <script src="script.js"></script>
+        <ul>
+            <li > <a href="https://es.wikipedia.org/wiki/Lima" class="opcion">negros enterosssssssss
+                
+            </a>
+            
+            </li>
+            <img src="Assets/img/images.jpg" alt="">
+            <li>
+                mack arenas
+            </li>
+        </ul>
+                <p>Hola, mi nombre es <span class="nombre">____</span>, mucho gusto</p>
+    </body>
+    
+    </html>
